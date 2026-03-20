@@ -1,0 +1,96 @@
+{
+  "avg_duration_ms_by_mode": {
+    "rag_docs": 1915.5,
+    "rewrite_baseline": 2021.5,
+    "vanilla": 1959.25
+  },
+  "base_version_id": "legacy",
+  "compare_version_ids": [
+    "modern"
+  ],
+  "drift_break_rate": {
+    "rag_docs": {
+      "modern": 0.0
+    },
+    "vanilla": {
+      "modern": 1.0
+    }
+  },
+  "exec_at_1": {
+    "rag_docs": {
+      "legacy": 1.0,
+      "modern": 1.0
+    },
+    "rewrite_baseline": {
+      "legacy": null,
+      "modern": 1.0
+    },
+    "vanilla": {
+      "legacy": 1.0,
+      "modern": 1.0
+    }
+  },
+  "exec_rate_all": {
+    "rag_docs": {
+      "legacy": 1.0,
+      "modern": 1.0
+    },
+    "rewrite_baseline": {
+      "legacy": null,
+      "modern": 1.0
+    },
+    "vanilla": {
+      "legacy": 1.0,
+      "modern": 1.0
+    }
+  },
+  "execution_count": 10,
+  "experiment_id": "demo_forward_compat",
+  "failure_taxonomy": {
+    "rag_docs": {
+      "legacy": {},
+      "modern": {}
+    },
+    "rewrite_baseline": {
+      "legacy": {},
+      "modern": {}
+    },
+    "vanilla": {
+      "legacy": {},
+      "modern": {
+        "missing_or_renamed_symbol": 2
+      }
+    }
+  },
+  "generation_count": 6,
+  "modes": [
+    "rag_docs",
+    "rewrite_baseline",
+    "vanilla"
+  ],
+  "pass_at_1": {
+    "rag_docs": {
+      "legacy": 1.0,
+      "modern": 1.0
+    },
+    "rewrite_baseline": {
+      "legacy": null,
+      "modern": 1.0
+    },
+    "vanilla": {
+      "legacy": 1.0,
+      "modern": 0.0
+    }
+  },
+  "rag_gain": {
+    "modern": 1.0
+  },
+  "rewrite_repair_rate": {
+    "modern": 1.0
+  },
+  "task_count": 2,
+  "versions": [
+    "legacy",
+    "modern"
+  ]
+}
